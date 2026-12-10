@@ -1,34 +1,54 @@
 🕘️更新时间,#genre#
-2026-12-08 07:31:19,https://event.pull.hebtv.com/jishi/cp2.m3u8$订阅源
+2026-12-10 08:31:43,http://go.kdsvip.top/ysp/cctv2$订阅源
 
 📺央视频道,#genre#
+CCTV-2,http://go.kdsvip.top/ysp/cctv2$订阅源
+CCTV-2,http://go.kdsvip.top/ysp/cctv2$订阅源
+CCTV-4,http://go.kdsvip.top/ysp/cctv4$订阅源
+CCTV-5+,http://go.kdsvip.top/ysp/cctv5p$订阅源
+CCTV-7,http://go.kdsvip.top/ysp/cctv7$订阅源
+CCTV-12,http://go.kdsvip.top/ysp/cctv12$订阅源
 CCTV-14,https://event.pull.hebtv.com/jishi/cp2.m3u8$订阅源
 CCTV-14,https://event.pull.hebtv.com/jishi/cp2.m3u8$订阅源
 CCTV-14,https://event.pull.hebtv.com/jishi/cp2.m3u8#rtsp://103.251.96.71/PLTV/88888888/224/3221225783/10000100000000060000000000726027_0.smil?icpid=SSPID&accounttype=1&limitflux=-1&limitdur=-1&accountinfo=:20240213104135$订阅源
+CCTV-16,http://go.kdsvip.top/ysp/cctv16$订阅源
 
 📡卫视频道,#genre#
+天津卫视,http://go.kdsvip.top/ysp/tjws$订阅源
+重庆卫视,http://go.kdsvip.top/ysp/cqws$订阅源
+吉林卫视,http://go.kdsvip.top/ysp/jlws$订阅源
+山西卫视,http://go.kdsvip.top/ysp/sxiws$订阅源
+内蒙古卫视,http://go.kdsvip.top/ysp/nmgws$订阅源
+安徽卫视,http://go.kdsvip.top/ysp/ahws$订阅源
+广西卫视,http://go.kdsvip.top/ysp/gxws$订阅源
+西藏卫视,http://go.kdsvip.top/ysp/xzws$订阅源
 甘肃卫视,https://live.gstv.com.cn/live/oxfhvoy.m3u8$订阅源
 甘肃卫视,https://live.gstv.com.cn/live/oxfhvoy.m3u8$订阅源
-海峡卫视,https://10.fast.hidns.vip/163189/hxws/$订阅源
-海峡卫视,https://10.fast.hidns.vip/163189/hxws/$订阅源
+宁夏卫视,http://go.kdsvip.top/ysp/nxws$订阅源
+青海卫视,http://go.kdsvip.top/ysp/qhws$订阅源
+海南卫视,http://go.kdsvip.top/ysp/hainws$订阅源
+三沙卫视,http://go.kdsvip.top/ysp/ssws$订阅源
 海峡卫视,https://cdn.qd.je/163189/hxws$订阅源
 海峡卫视,https://cdn.qd.je/163189/hxws$订阅源
 海峡卫视,https://cdn.qd.je/163189/hxws2$订阅源
 海峡卫视,https://cdn.qd.je/163189.php?id=hxws$订阅源
 海峡卫视,https://cdn.qd.je/163189.php?id=hxws2$订阅源
+海峡卫视,https://10.fast.hidns.vip/163189/hxws/$订阅源
+海峡卫视,https://10.fast.hidns.vip/163189/hxws/$订阅源
 海峡卫视,http://cdn5.163189.xyz/163189/hxws$订阅源
+兵团卫视,http://go.kdsvip.top/ysp/btws$订阅源
 
 📺地方频道,#genre#
 广东体育,https://cdn.qd.je/163189/gdty$订阅源
 
 📺港澳台频道,#genre#
-ViuTV,https://10.fast.hidns.vip/163189/viu/$订阅源
-ViuTV,https://10.fast.hidns.vip/163189/viu/video/index.php$订阅源
 ViuTV,https://cdn.qd.je/163189/viu$订阅源
 ViuTV,https://cdn.qd.je/163189.php?id=viu$订阅源
+ViuTV,https://10.fast.hidns.vip/163189/viu/$订阅源
+ViuTV,https://10.fast.hidns.vip/163189/viu/video/index.php$订阅源
 ViuTV,http://cdn5.163189.xyz/163189/viu$订阅源
-ViuTVsix,https://10.fast.hidns.vip/163189/viu6/$订阅源
 ViuTVsix,https://cdn.qd.je/163189/viu6$订阅源
+ViuTVsix,https://10.fast.hidns.vip/163189/viu6/$订阅源
 台视,https://epg.pw/stream/b6ef139af72b61f7963bb54d0bf7c1c33f13d61f4eb50c9346e2c8ce8812c3e9.m3u8$订阅源
 台视,https://epg.pw/stream/b6ef139af72b61f7963bb54d0bf7c1c33f13d61f4eb50c9346e2c8ce8812c3e9.m3u8$订阅源
 中视,https://epg.pw/stream/6478902e04ad499ce467058635c654d97c58f48c47a2d4083253e79c6ecc2429.m3u8$订阅源
