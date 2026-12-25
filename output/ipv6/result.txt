@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-24 01:00:21,http://cdn5.163189.xyz/163189/cctv1$订阅源
+2026-12-26 01:00:22,http://cdn5.163189.xyz/163189/cctv1$订阅源
 
 📺央视频道,#genre#
 CCTV-1,http://cdn5.163189.xyz/163189/cctv1$订阅源
@@ -9,8 +9,6 @@ CCTV-1,http://go.kdsvip.top/ysp/cctv1$订阅源
 CCTV-1,http://go.kdsvip.top/ysp/cctv1$订阅源
 CCTV-2,http://cdn5.163189.xyz/163189/cctv2$订阅源
 CCTV-2,http://go.kdsvip.top/ysp/cctv2$订阅源
-CCTV-2,http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1798189628&sign=febb5201324c9e78dc569de40f835c57&major_anchor_level=common&exp_hrchy=w1&arch_hrchy=w1&t_id=037-202612181707075290ED3B0D4C8B08A409-Ja39Za$订阅源
-CCTV-2,http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1798189628&sign=febb5201324c9e78dc569de40f835c57&major_anchor_level=common&exp_hrchy=w1&arch_hrchy=w1&t_id=037-202612181707075290ED3B0D4C8B08A409-Ja39Za$订阅源
 CCTV-3,http://cdn5.163189.xyz/163189/cctv3$订阅源
 CCTV-4,http://cdn5.163189.xyz/163189/cctv4$订阅源
 CCTV-4,http://go.kdsvip.top/ysp/cctv4$订阅源
@@ -18,9 +16,12 @@ CCTV-5+,http://go.kdsvip.top/ysp/cctv5p$订阅源
 CCTV-6,http://go.kdsvip.top/ysp/cctv6$订阅源
 CCTV-7,http://go.kdsvip.top/ysp/cctv7$订阅源
 CCTV-8,http://go.kdsvip.top/ysp/cctv8$订阅源
+CCTV-9,http://cdn5.163189.xyz/163189/cctv9$订阅源
+CCTV-11,http://go.kdsvip.top/ysp/cctv11$订阅源
 CCTV-12,http://cdn5.163189.xyz/163189/cctv12$订阅源
 CCTV-12,http://go.kdsvip.top/ysp/cctv12$订阅源
 CCTV-14,http://cdn5.163189.xyz/163189/cctv14$订阅源
+CCTV-14,http://go.kdsvip.top/ysp/cctv14$订阅源
 CCTV-14,https://event.pull.hebtv.com/jishi/cp2.m3u8$订阅源
 CCTV-14,https://event.pull.hebtv.com/jishi/cp2.m3u8$订阅源
 CCTV-14,https://event.pull.hebtv.com/jishi/cp2.m3u8#rtsp://103.251.96.71/PLTV/88888888/224/3221225783/10000100000000060000000000726027_0.smil?icpid=SSPID&accounttype=1&limitflux=-1&limitdur=-1&accountinfo=:20240213104135$订阅源
@@ -42,11 +43,11 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 山西卫视,http://go.kdsvip.top/ysp/sxiws$订阅源
 内蒙古卫视,http://go.kdsvip.top/ysp/nmgws$订阅源
 安徽卫视,http://go.kdsvip.top/ysp/ahws$订阅源
-浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8$订阅源
-浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8$订阅源
 浙江卫视,https://ali-xwl.cztv.com/live/channel01720Pnew.m3u8$订阅源
 浙江卫视,https://ali-xwl.cztv.com/live/channel01720Pnew.m3u8$订阅源
 浙江卫视,https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8$订阅源
+浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8$订阅源
+浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8$订阅源
 江西卫视,http://go.kdsvip.top/ysp/jxws$订阅源
 湖北卫视,http://go.kdsvip.top/ysp/hubws$订阅源
 广西卫视,http://go.kdsvip.top/ysp/gxws$订阅源
@@ -93,8 +94,6 @@ ViuTVsix,https://cdn.qd.je/163189/viu6$订阅源
 ViuTVsix,https://10.fast.hidns.vip/163189/viu6/$订阅源
 台视,https://iptv.yang-1989.xyz/tw/8qqc5j.m3u8$订阅源
 台视,https://iptv.yang-1989.xyz/tw/8qqc5j.m3u8$订阅源
-中视,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV42.m3u8$订阅源
-中视,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV42.m3u8$订阅源
 华视,https://epg.pw/stream/2ef08642072574008f65939021951a59fe9fc71369c751393f40a1b2234e18c9.m3u8$订阅源
 华视,https://epg.pw/stream/2ef08642072574008f65939021951a59fe9fc71369c751393f40a1b2234e18c9.m3u8$订阅源
 公视,https://epg.pw/stream/5c0663273403c40461cd1ae04cc5cfa4bb9d5d626270d5ec1754aeb554c3020b.m3u8$订阅源
